@@ -187,19 +187,6 @@ Cancel an existing ride
 
 ---
 
-# 📷 Screenshots
-
-(Add screenshots here)
-
-Examples:
-
-Dashboard  
-Offer Ride Page  
-Find Ride Page  
-Ride Booking Page  
-
----
-
 # 🚀 Future Improvements
 
 • Real-time ride tracking  
