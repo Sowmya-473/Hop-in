@@ -205,11 +205,3 @@ CampusPool helps:
 • Promote sustainable transportation  
 • Save fuel and travel costs  
 • Improve mobility within the campus community  
-
----
-
-# 👨‍💻 Author
-
-Cavin Chandran  
-Integrated M.Tech CSE (Business Analytics)  
-VIT Chennai
